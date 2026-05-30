@@ -1,0 +1,12 @@
+rootDir='dataset';%数据集路径
+classes={'A','C','Five','V'};%手势类别
+featureM=[];
+label_vector=[];%初始化
+for n=1:length(classes)
+    className=classes(n);
+    imgDir=fullfile(rootDir, class_ame);
+    imgFiles = dir(fullfile(imgDir, '*.png'));
+    fprintf('正在读取类别: %s\n', className);
+    for i=1:length(imgFiles)
+         imgPath = fullfile(imgDir, imgFiles(i).name);
+
